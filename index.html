@@ -6,28 +6,23 @@
 <title>Magesh Kumar E — Full Stack Developer</title>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<noscript><style>.skill-group,.project-card,.stat-card,.cert-card,.edu-item{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
 <body>
 
-<canvas id="bg-canvas" aria-hidden="true"></canvas>
-<div id="cur" aria-hidden="true"></div>
-<div id="cur-ring" aria-hidden="true"></div>
+<canvas id="bg-canvas"></canvas>
+<div id="cur"></div>
+<div id="cur-ring"></div>
 
 <!-- NAV -->
-<nav aria-label="Primary">
+<nav>
   <a href="#hero" class="nav-logo">MK//</a>
-  <button type="button" class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNav">
-    <span></span><span></span><span></span>
-  </button>
-  <div class="nav-links" id="primaryNav">
+  <div class="nav-links">
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
     <a href="#education">Education</a>
     <a href="#contact">Contact</a>
-    <a href="https://github.com/EMagesh1408" target="_blank" rel="noopener noreferrer" class="nav-github">⌥ GitHub</a>
+    <a href="https://github.com/EMagesh1408" target="_blank" rel="noopener noreferrer" style="color:var(--c1);border:1px solid rgba(0,255,247,0.3);padding:6px 14px;border-radius:3px;box-shadow:0 0 10px rgba(0,255,247,0.1)">⌥ GitHub</a>
   </div>
 </nav>
 
@@ -82,45 +77,31 @@
   <h2 class="sec-title">My Tech<br><span class="hl">Arsenal</span></h2>
   <div class="skills-grid">
     <div class="skill-group">
-      <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
-      <h3 class="skill-group-name">Frontend</h3>
+      <span class="skill-icon">⚡</span>
+      <div class="skill-group-name">Frontend</div>
       <div class="skill-tags">
-        <span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span><span class="skill-tag">JavaScript</span><span class="skill-tag">React.js</span><span class="skill-tag">Vite</span><span class="skill-tag">Tailwind CSS</span>
+        <span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span><span class="skill-tag">JavaScript</span><span class="skill-tag">React.js</span><span class="skill-tag">Tailwind CSS</span><span class="skill-tag">Bootstrap</span>
       </div>
     </div>
     <div class="skill-group">
-      <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><line x1="6" y1="6.5" x2="6.01" y2="6.5"/><line x1="6" y1="17.5" x2="6.01" y2="17.5"/></svg></span>
-      <h3 class="skill-group-name">Backend</h3>
+      <span class="skill-icon">🔧</span>
+      <div class="skill-group-name">Backend</div>
       <div class="skill-tags">
-        <span class="skill-tag">Node.js</span><span class="skill-tag">Express.js</span><span class="skill-tag">REST APIs</span>
+        <span class="skill-tag">Python</span><span class="skill-tag">Java</span><span class="skill-tag">Node.js</span><span class="skill-tag">Express.js</span><span class="skill-tag">REST APIs</span><span class="skill-tag">Flask</span>
       </div>
     </div>
     <div class="skill-group">
-      <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></span>
-      <h3 class="skill-group-name">Database</h3>
+      <span class="skill-icon">🗄️</span>
+      <div class="skill-group-name">Database</div>
       <div class="skill-tags">
-        <span class="skill-tag">MongoDB</span><span class="skill-tag">PostgreSQL</span><span class="skill-tag">Supabase</span><span class="skill-tag">MySQL</span>
+        <span class="skill-tag">MongoDB</span><span class="skill-tag">MySQL</span><span class="skill-tag">PostgreSQL</span><span class="skill-tag">Firebase</span>
       </div>
     </div>
     <div class="skill-group">
-      <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span>
-      <h3 class="skill-group-name">Authentication</h3>
+      <span class="skill-icon">🛠️</span>
+      <div class="skill-group-name">Tools &amp; Others</div>
       <div class="skill-tags">
-        <span class="skill-tag">JWT</span><span class="skill-tag">bcrypt</span>
-      </div>
-    </div>
-    <div class="skill-group">
-      <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></span>
-      <h3 class="skill-group-name">Tools &amp; Platforms</h3>
-      <div class="skill-tags">
-        <span class="skill-tag">Git</span><span class="skill-tag">GitHub</span><span class="skill-tag">VS Code</span><span class="skill-tag">Postman</span><span class="skill-tag">Vercel</span><span class="skill-tag">Render</span>
-      </div>
-    </div>
-    <div class="skill-group">
-      <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>
-      <h3 class="skill-group-name">Additional Technologies</h3>
-      <div class="skill-tags">
-        <span class="skill-tag">PWA</span><span class="skill-tag">Recharts</span>
+        <span class="skill-tag">Git</span><span class="skill-tag">GitHub</span><span class="skill-tag">VS Code</span><span class="skill-tag">Linux</span><span class="skill-tag">Networking</span><span class="skill-tag">DSA</span>
       </div>
     </div>
   </div>
@@ -131,129 +112,38 @@
   <div class="sec-label"><span>03</span> Projects</div>
   <h2 class="sec-title">Things I've<br><span class="hl">Built</span></h2>
   <div class="projects-grid">
-
-    <!-- Project 01 · Featured full-stack project -->
-    <article class="project-card project-card--featured" aria-labelledby="project-01-title">
-      <div class="project-thumb">
-        <img src="assets/projects/nptel.webp" alt="GNC NPTEL Tracking &amp; Management System sign-in page with the Guru Nanak College crest" width="1440" height="900" loading="lazy" decoding="async">
-        <span class="project-flag">Featured · Full Stack</span>
-        <div class="project-hologram" aria-hidden="true"><svg viewBox="0 0 60 60"><polygon points="30,5 55,20 55,40 30,55 5,40 5,20"/><polygon points="30,15 45,23 45,38 30,46 15,38 15,23"/></svg></div>
-      </div>
-      <div class="project-body">
-        <div class="project-num">Project 01</div>
-        <h3 class="project-title" id="project-01-title">GNC NPTEL Tracking &amp; Management System</h3>
-        <p class="project-desc">A full-stack college management platform developed to simplify NPTEL course tracking, student progress monitoring and certificate management.</p>
-        <ul class="project-stack" aria-label="Technologies used">
-          <li class="stack-tag">React.js</li>
-          <li class="stack-tag">Vite</li>
-          <li class="stack-tag">Tailwind CSS</li>
-          <li class="stack-tag">Node.js</li>
-          <li class="stack-tag">Express.js</li>
-          <li class="stack-tag">Supabase (PostgreSQL)</li>
-          <li class="stack-tag">JWT Authentication</li>
-          <li class="stack-tag">Recharts</li>
-          <li class="stack-tag">PWA</li>
-        </ul>
-        <div class="project-actions">
-          <a class="project-btn project-btn--live" href="https://gnc-nptel-tracking-system.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open GNC NPTEL Tracking and Management System live demo in a new tab">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Live Demo
-          </a>
-          <a class="project-btn project-btn--github" href="https://github.com/EMagesh1408/Gnc-nptel-tracking-system" target="_blank" rel="noopener noreferrer" aria-label="View GNC NPTEL Tracking and Management System source code on GitHub in a new tab">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-            GitHub
-          </a>
-        </div>
-      </div>
-    </article>
-
-    <!-- Project 02 · Featured full-stack project -->
-    <article class="project-card project-card--featured" aria-labelledby="project-02-title">
-      <div class="project-thumb">
-        <img src="assets/projects/workforce360.webp" alt="Workforce360 sign-in page with a welcome card on a blue and purple background" width="1440" height="900" loading="lazy" decoding="async">
-        <span class="project-flag">Featured · Full Stack</span>
-        <div class="project-hologram" aria-hidden="true"><svg viewBox="0 0 60 60"><rect x="8" y="8" width="44" height="44" rx="4"/><circle cx="22" cy="24" r="6"/><path d="M10 44 Q22 32 34 38 Q44 32 50 38"/><line x1="34" y1="18" x2="50" y2="18"/><line x1="34" y1="26" x2="50" y2="26"/><line x1="34" y1="34" x2="46" y2="34"/></svg></div>
-      </div>
-      <div class="project-body">
-        <div class="project-num">Project 02</div>
-        <h3 class="project-title" id="project-02-title">Workforce 360 – Employee Management System</h3>
-        <p class="project-desc">A full-stack employee management platform designed to manage employee information and streamline employee-related administrative operations.</p>
-        <ul class="project-stack" aria-label="Technologies used">
-          <li class="stack-tag">React.js</li>
-          <li class="stack-tag">Node.js</li>
-          <li class="stack-tag">Express.js</li>
-          <li class="stack-tag">MongoDB</li>
-          <li class="stack-tag">REST APIs</li>
-          <li class="stack-tag">Authentication</li>
-          <li class="stack-tag">Vercel / Render</li>
-        </ul>
-        <div class="project-actions">
-          <a class="project-btn project-btn--live" href="https://workforce360-beta.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Workforce 360 live demo in a new tab">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Live Demo
-          </a>
-          <a class="project-btn project-btn--github" href="https://github.com/EMagesh1408/Workforce360" target="_blank" rel="noopener noreferrer" aria-label="View Workforce 360 source code on GitHub in a new tab">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-            GitHub
-          </a>
-        </div>
-      </div>
-    </article>
-
-    <!-- Project 03 -->
-    <article class="project-card" aria-labelledby="project-03-title">
-      <div class="project-thumb">
-        <img src="assets/projects/bodylife.webp" alt="Bodylife Fitness Studio homepage hero with gym services and membership plans" width="1440" height="900" loading="lazy" decoding="async">
-        <div class="project-hologram" aria-hidden="true"><svg viewBox="0 0 60 60"><path d="M6.5 6.5v11"/><path d="M17.5 6.5v11"/><path d="M3 9v6"/><path d="M21 9v6"/><path d="M6.5 12h11"/></svg></div>
-      </div>
-      <div class="project-body">
-        <div class="project-num">Project 03</div>
-        <h3 class="project-title" id="project-03-title">Bodylife Fitness Studio</h3>
-        <p class="project-desc">A modern fitness studio website designed to present gym services, fitness information and a professional online presence.</p>
-        <ul class="project-stack" aria-label="Technologies used">
-          <li class="stack-tag">HTML5</li>
-          <li class="stack-tag">CSS3</li>
-          <li class="stack-tag">JavaScript</li>
-          <li class="stack-tag">Responsive Web Design</li>
-        </ul>
-        <div class="project-actions">
-          <a class="project-btn project-btn--github" href="https://github.com/EMagesh1408/Bodylife-fitness-studio-webpage" target="_blank" rel="noopener noreferrer" aria-label="View Bodylife Fitness Studio source code on GitHub in a new tab">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-            GitHub
-          </a>
-        </div>
-      </div>
-    </article>
-
-    <!-- Project 04 -->
-    <article class="project-card" aria-labelledby="project-04-title">
-      <div class="project-thumb">
-        <img src="assets/projects/mk-labs.webp" alt="MK Labs homepage hero showing a customizable MK One smartphone in gold" width="1440" height="900" loading="lazy" decoding="async">
-        <div class="project-hologram" aria-hidden="true"><svg viewBox="0 0 60 60"><rect x="18" y="5" width="24" height="50" rx="5"/><line x1="26" y1="10" x2="34" y2="10"/><circle cx="30" cy="48" r="2"/><rect x="23" y="16" width="14" height="24" rx="1"/></svg></div>
-      </div>
-      <div class="project-body">
-        <div class="project-num">Project 04</div>
-        <h3 class="project-title" id="project-04-title">MK Labs – Custom Smartphone Platform</h3>
-        <p class="project-desc">A creative smartphone platform showcasing product presentation and customization through a modern web interface.</p>
-        <ul class="project-stack" aria-label="Technologies used">
-          <li class="stack-tag">HTML5</li>
-          <li class="stack-tag">CSS3</li>
-          <li class="stack-tag">JavaScript</li>
-          <li class="stack-tag">Responsive Web Design</li>
-          <li class="stack-tag">UI/UX Design</li>
-        </ul>
-        <div class="project-actions">
-          <a class="project-btn project-btn--live" href="https://emagesh1408.github.io/MK-Labs/" target="_blank" rel="noopener noreferrer" aria-label="Open MK Labs live demo in a new tab">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Live Demo
-          </a>
-          <a class="project-btn project-btn--github" href="https://github.com/EMagesh1408/MK-Labs" target="_blank" rel="noopener noreferrer" aria-label="View MK Labs source code on GitHub in a new tab">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-            GitHub
-          </a>
-        </div>
-      </div>
-    </article>
+    <a class="project-card" href="https://employeemanagementsystemclaude.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Employee Management System">
+      <div class="project-hologram"><svg viewBox="0 0 60 60"><rect x="8" y="8" width="44" height="44" rx="4"/><circle cx="22" cy="24" r="6"/><path d="M10 44 Q22 32 34 38 Q44 32 50 38"/><line x1="34" y1="18" x2="50" y2="18"/><line x1="34" y1="26" x2="50" y2="26"/><line x1="34" y1="34" x2="46" y2="34"/></svg></div>
+      <div class="project-num">Project 01</div>
+      <div class="project-title">Employee Management System</div>
+      <p class="project-desc">A full-stack MERN application for managing employees — featuring role-based authentication, CRUD for employee records, department management, attendance tracking, and a responsive React dashboard with real-time data via RESTful Express.js APIs backed by MongoDB.</p>
+      <div class="project-stack"><span class="stack-tag">React.js</span><span class="stack-tag">Express.js</span><span class="stack-tag">MongoDB</span><span class="stack-tag">Node.js</span><span class="stack-tag">REST API</span></div>
+      <span class="project-link">View Project <span class="project-link-arrow">→</span></span>
+    </a>
+    <a class="project-card" href="https://emagesh1408.github.io/MK-Labs/" target="_blank" rel="noopener noreferrer" aria-label="Open MK Labs">
+      <div class="project-hologram"><svg viewBox="0 0 60 60"><rect x="18" y="5" width="24" height="50" rx="5"/><line x1="26" y1="10" x2="34" y2="10"/><circle cx="30" cy="48" r="2"/><rect x="23" y="16" width="14" height="24" rx="1"/></svg></div>
+      <div class="project-num">Project 02</div>
+      <div class="project-title">MK Labs — Custom Smartphone Platform</div>
+      <p class="project-desc">A next-generation smartphone concept where customers can build a phone based on their needs. Users can choose Gaming, Camera, Battery, or Daily Use and customize the phone’s design, processor, camera, battery, RAM, and storage with transparent upgrade pricing.</p>
+      <div class="project-stack"><span class="stack-tag">Smartphone Concept</span><span class="stack-tag">Product Design</span><span class="stack-tag">UI/UX Design</span><span class="stack-tag">Full Stack Development</span></div>
+      <span class="project-link">View Project <span class="project-link-arrow">→</span></span>
+    </a>
+    <a class="project-card" href="https://emagesh1408.github.io/Cgpa-Calculator/" target="_blank" rel="noopener noreferrer" aria-label="Open CGPA Calculator">
+      <div class="project-hologram"><svg viewBox="0 0 60 60"><path d="M15 10 H45 V50 H15 Z"/><path d="M22 20 H38"/><path d="M22 30 H38"/><path d="M22 40 H38"/></svg></div>
+      <div class="project-num">Project 03</div>
+      <div class="project-title">CGPA Calculator</div>
+      <p class="project-desc">A user-friendly web application that helps students calculate their semester-wise and cumulative CGPA accurately. It features real-time calculations, grade-to-point conversion, and an intuitive interface for tracking academic performance.</p>
+      <div class="project-stack"><span class="stack-tag">HTML</span><span class="stack-tag">CSS</span><span class="stack-tag">JavaScript</span><span class="stack-tag">Local Storage</span><span class="stack-tag">Responsive UI</span></div>
+      <span class="project-link">View Project <span class="project-link-arrow">→</span></span>
+    </a>
+    <a class="project-card" href="https://nptel-tracking-and-management-syste.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open NPTEL Tracking &amp; Management System on GitHub">
+      <div class="project-hologram"><svg viewBox="0 0 60 60"><polygon points="30,5 55,20 55,40 30,55 5,40 5,20"/><polygon points="30,15 45,23 45,38 30,46 15,38 15,23"/></svg></div>
+      <div class="project-num">Project 04</div>
+      <div class="project-title">NPTEL Tracking &amp; Management System</div>
+      <p class="project-desc">A full-stack MERN application for tracking students' NPTEL courses, with role-based logins for Admin, HOD and Staff. It supports bulk Excel upload of students, certificate upload and verification, and a six-stage course lifecycle from enrollment to qualified. Department-scoped dashboards show live charts and stats, and reports export to Excel or PDF.</p>
+      <div class="project-stack"><span class="stack-tag">React.js</span><span class="stack-tag">Express.js</span><span class="stack-tag">MongoDB</span><span class="stack-tag">Node.js</span><span class="stack-tag">JWT Auth</span><span class="stack-tag">REST API</span></div>
+      <span class="project-link">View Project <span class="project-link-arrow">→</span></span>
+    </a>
   </div>
 </section>
 
@@ -288,8 +178,8 @@
 
 <!-- CONTACT -->
 <section id="contact">
-  <div class="sec-label center"><span>05</span> Contact</div>
-  <h2 class="sec-title center">Let's Build<br><span class="hl">Something Great</span></h2>
+  <div class="sec-label" style="justify-content:center"><span>05</span> Contact</div>
+  <h2 class="sec-title" style="text-align:center">Let's Build<br><span class="hl">Something Great</span></h2>
   <div class="contact-inner">
     <p class="contact-intro">Whether you have a project in mind, a collaboration, or just want to say hello — I'd love to hear from you.</p>
     <div class="contact-form">
@@ -308,7 +198,7 @@
         <label class="form-label" for="visitorMsg">Message</label>
         <textarea class="form-input" id="visitorMsg" placeholder="Tell me about your project or idea..."></textarea>
       </div>
-      <button type="button" class="form-submit" onclick="sendMail()">⬡ &nbsp;Transmit Message</button>
+      <button class="form-submit" onclick="sendMail()">⬡ &nbsp;Transmit Message</button>
       <div class="toast" id="toast">✓ Opening your email app now...</div>
     </div>
   </div>
