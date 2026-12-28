@@ -131,12 +131,21 @@ section{position:relative;z-index:10;padding:110px 60px}
 .project-desc{font-size:0.88rem;line-height:1.75;color:var(--muted);margin-bottom:30px}
 .project-stack{display:flex;flex-wrap:wrap;gap:6px}
 .project-desc{flex-grow:1}
-.project-link{margin-top:26px;font-family:'JetBrains Mono',monospace;font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--c1);opacity:0.75;transition:opacity 0.3s}
-.project-link-arrow{display:inline-block;transition:transform 0.3s}
-.project-card:hover .project-link{opacity:1}
-.project-card:hover .project-link-arrow{transform:translateX(6px)}
-.project-links{margin-top:26px;display:flex;gap:24px;flex-wrap:wrap}
-.project-links .project-link{margin-top:0;text-decoration:none}
+.project-links{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+.project-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:11px 22px;border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:0.7rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;position:relative;overflow:hidden;white-space:nowrap;transition:transform 0.25s,box-shadow 0.25s,background-color 0.25s,border-color 0.25s,color 0.25s}
+.project-link:focus-visible{outline:2px solid var(--c1);outline-offset:3px}
+.project-link:active{transform:translateY(0) scale(0.97)}
+.btn-demo{background:linear-gradient(90deg,#00fff7,#4dd8ff 45%,#b26bff);color:#010208;box-shadow:0 8px 24px rgba(0,255,247,0.25)}
+.btn-demo::after{content:'';position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,0.55),transparent);transform:skewX(-20deg);transition:left 0.5s ease}
+.btn-demo:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(191,0,255,0.35)}
+.btn-demo:hover::after{left:130%}
+.btn-github{background:rgba(255,255,255,0.04);border:1px solid rgba(0,255,247,0.35);color:var(--text)}
+.btn-github svg{width:17px;height:17px;fill:var(--c1);flex-shrink:0;transition:transform 0.25s}
+.btn-github:hover{transform:translateY(-2px);border-color:var(--c1);background:rgba(0,255,247,0.09);box-shadow:0 10px 26px rgba(0,255,247,0.18);color:#fff}
+.btn-github:hover svg{transform:rotate(-8deg) scale(1.12)}
+.project-link-arrow{display:inline-block;font-weight:700;transition:transform 0.25s}
+.btn-demo:hover .project-link-arrow{transform:translate(3px,-3px)}
+@media(prefers-reduced-motion:reduce){.project-link,.btn-demo::after,.btn-github svg,.project-link-arrow{transition:none}.btn-demo:hover,.btn-github:hover,.btn-demo:hover .project-link-arrow,.btn-github:hover svg{transform:none}}
 .stack-tag{font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.1em;padding:4px 12px;border:1px solid rgba(191,0,255,0.3);color:var(--c2);border-radius:2px;background:rgba(191,0,255,0.06);transition:all 0.25s}
 .stack-tag:hover{border-color:rgba(191,0,255,0.6);box-shadow:0 0 10px rgba(191,0,255,0.2)}
 
