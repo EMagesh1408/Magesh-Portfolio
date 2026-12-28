@@ -1,3 +1,5 @@
+const REDUCE_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 /* ═══════════════════════════════════════
    3D PARTICLE / GRID CANVAS BACKGROUND
 ═══════════════════════════════════════ */
@@ -124,7 +126,7 @@
     ctx.fillStyle=lg; ctx.fillRect(0,lineY,W,1.5);
 
     t++;
-    requestAnimationFrame(frame);
+    if(!REDUCE_MOTION) requestAnimationFrame(frame);
   }
   frame();
 })();
@@ -141,7 +143,7 @@ document.addEventListener('mousemove',e=>{
 (function animRing(){
   rx+=(mx-rx-20)*0.12; ry+=(my-ry-20)*0.12;
   ring.style.left=rx+'px'; ring.style.top=ry+'px';
-  requestAnimationFrame(animRing);
+  if(!REDUCE_MOTION) requestAnimationFrame(animRing);
 })();
 document.querySelectorAll('a,button,.project-card,.skill-group,.stat-card,.cert-card').forEach(el=>{
   el.addEventListener('mouseenter',()=>{ cur.style.transform='scale(2.5)'; ring.style.transform='scale(1.5)'; ring.style.borderColor='rgba(191,0,255,0.8)'; });
@@ -151,29 +153,63 @@ document.querySelectorAll('a,button,.project-card,.skill-group,.stat-card,.cert-
 /* ═══════════════════════════════════
    3D CARD TILT ON HOVER
 ═══════════════════════════════════ */
-document.querySelectorAll('.stat-card,.skill-group,.project-card,.cert-card').forEach(card=>{
-  card.addEventListener('mousemove',e=>{
-    const r=card.getBoundingClientRect();
-    const x=(e.clientX-r.left)/r.width-0.5;
-    const y=(e.clientY-r.top)/r.height-0.5;
-    card.style.transform=`translateY(-8px) rotateX(${-y*12}deg) rotateY(${x*12}deg)`;
+if(!REDUCE_MOTION){
+  document.querySelectorAll('.stat-card,.skill-group,.project-card,.cert-card').forEach(card=>{
+    const strength = card.classList.contains('project-card') ? 4 : 10;
+    card.addEventListener('mousemove',e=>{
+      const r=card.getBoundingClientRect();
+      const x=(e.clientX-r.left)/r.width-0.5;
+      const y=(e.clientY-r.top)/r.height-0.5;
+      card.style.transform=`translateY(-8px) rotateX(${-y*strength}deg) rotateY(${x*strength}deg)`;
+    });
+    card.addEventListener('mouseleave',()=>{ card.style.transform=''; });
   });
-  card.addEventListener('mouseleave',()=>{ card.style.transform=''; });
-});
+}
 
 /* ═══════════════════════════════════
    SCROLL REVEAL
 ═══════════════════════════════════ */
-const observer=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{
-    if(e.isIntersecting){ e.target.style.opacity='1'; e.target.style.transform='translateY(0)'; }
+const revealEls=document.querySelectorAll('.skill-group,.project-card,.stat-card,.cert-card,.edu-item');
+if(REDUCE_MOTION){
+  revealEls.forEach(el=>{ el.style.opacity='1'; });
+}else{
+  const observer=new IntersectionObserver((entries,obs)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.style.opacity='1';
+        e.target.style.transform='translateY(0)';
+        obs.unobserve(e.target);
+        // Hand transform control back to the hover/tilt effects once revealed
+        setTimeout(()=>{ e.target.style.transition=''; e.target.style.transform=''; },750);
+      }
+    });
+  },{threshold:0.1});
+  revealEls.forEach(el=>{
+    el.style.opacity='0'; el.style.transform='translateY(28px)';
+    el.style.transition='opacity 0.7s ease, transform 0.7s ease';
+    observer.observe(el);
   });
-},{threshold:0.1});
-document.querySelectorAll('.skill-group,.project-card,.stat-card,.cert-card,.edu-item').forEach(el=>{
-  el.style.opacity='0'; el.style.transform='translateY(28px)';
-  el.style.transition='opacity 0.7s ease, transform 0.7s ease';
-  observer.observe(el);
-});
+}
+
+/* ═══════════════════════════════════
+   MOBILE NAVIGATION
+═══════════════════════════════════ */
+(function(){
+  const nav=document.querySelector('nav');
+  const toggle=document.getElementById('navToggle');
+  const links=document.getElementById('primaryNav');
+  if(!nav||!toggle||!links) return;
+  function setNav(open){
+    nav.classList.toggle('open',open);
+    toggle.setAttribute('aria-expanded',String(open));
+    toggle.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');
+  }
+  toggle.addEventListener('click',()=>setNav(!nav.classList.contains('open')));
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setNav(false)));
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape') setNav(false); });
+  document.addEventListener('click',e=>{ if(nav.classList.contains('open')&&!nav.contains(e.target)) setNav(false); });
+  window.addEventListener('resize',()=>{ if(window.innerWidth>768) setNav(false); });
+})();
 
 /* ═══════════════════════════════════
    FORM → MAILTO
