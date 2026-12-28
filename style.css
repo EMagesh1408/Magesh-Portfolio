@@ -135,6 +135,8 @@ section{position:relative;z-index:10;padding:110px 60px}
 .project-link-arrow{display:inline-block;transition:transform 0.3s}
 .project-card:hover .project-link{opacity:1}
 .project-card:hover .project-link-arrow{transform:translateX(6px)}
+.project-links{margin-top:26px;display:flex;gap:24px;flex-wrap:wrap}
+.project-links .project-link{margin-top:0;text-decoration:none}
 .stack-tag{font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.1em;padding:4px 12px;border:1px solid rgba(191,0,255,0.3);color:var(--c2);border-radius:2px;background:rgba(191,0,255,0.06);transition:all 0.25s}
 .stack-tag:hover{border-color:rgba(191,0,255,0.6);box-shadow:0 0 10px rgba(191,0,255,0.2)}
 
