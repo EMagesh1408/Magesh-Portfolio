@@ -4,27 +4,52 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Magesh Kumar E — Full Stack Developer</title>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<meta name="description" content="Portfolio of Magesh Kumar E, a 3rd-year Full Stack Developer from Tamil Nadu, India. Building web apps with React, TypeScript, Node.js, Express, MongoDB and PostgreSQL. Open to internships.">
+<meta name="author" content="Magesh Kumar E">
+<meta name="theme-color" content="#010208">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Magesh Kumar E — Full Stack Developer">
+<meta property="og:description" content="Full-stack web apps with React, TypeScript, Node.js and modern databases. 3rd-year student, graduating 2027, open to internships.">
+<meta property="og:site_name" content="Magesh Kumar E">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Magesh Kumar E — Full Stack Developer">
+<meta name="twitter:description" content="Building end-to-end web experiences — pixel-perfect frontends to robust backends. Open to internships.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,4 58,18 58,46 32,60 6,46 6,18' fill='none' stroke='%2300fff7' stroke-width='5'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='24' font-weight='bold' fill='%23bf00ff' text-anchor='middle'%3EMK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Magesh Kumar E","jobTitle":"Full Stack Developer","email":"mailto:mageshelango1408@gmail.com","address":{"@type":"PostalAddress","addressRegion":"Tamil Nadu","addressCountry":"IN"},"sameAs":["https://github.com/EMagesh1408","https://www.instagram.com/actor_magesh1408"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Guru Nanak College (Autonomous), Velachery, Chennai"}}
+</script>
 </head>
 <body>
 
-<canvas id="bg-canvas"></canvas>
-<div id="cur"></div>
-<div id="cur-ring"></div>
+<a class="skip-link" href="#about">Skip to content</a>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+<div id="cur" aria-hidden="true"></div>
+<div id="cur-ring" aria-hidden="true"></div>
+<div id="scroll-progress" aria-hidden="true"></div>
 
 <!-- NAV -->
-<nav>
-  <a href="#hero" class="nav-logo">MK//</a>
-  <div class="nav-links">
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#education">Education</a>
-    <a href="#contact">Contact</a>
-    <a href="https://github.com/EMagesh1408" target="_blank" rel="noopener noreferrer" style="color:var(--c1);border:1px solid rgba(0,255,247,0.3);padding:6px 14px;border-radius:3px;box-shadow:0 0 10px rgba(0,255,247,0.1)">⌥ GitHub</a>
-  </div>
-</nav>
+<header>
+  <nav aria-label="Primary">
+    <a href="#hero" class="nav-logo">MK//</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="primaryNav">
+      <a href="#about" data-nav="about">About</a>
+      <a href="#skills" data-nav="skills">Skills</a>
+      <a href="#projects" data-nav="projects">Projects</a>
+      <a href="#education" data-nav="education">Education</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+      <a href="https://github.com/EMagesh1408" target="_blank" rel="noopener noreferrer" class="nav-github">⌥ GitHub</a>
+    </div>
+  </nav>
+</header>
+
+<main>
 
 <!-- HERO -->
 <section id="hero">
@@ -44,14 +69,15 @@
       <a href="https://github.com/EMagesh1408" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">🐙 GitHub</a>
       <a href="#contact" class="btn btn-ghost">Get in Touch</a>
     </div>
+    <p class="hero-meta">Tamil Nadu, India <span aria-hidden="true">·</span> Class of 2027 <span aria-hidden="true">·</span> React · TypeScript · Node.js</p>
   </div>
-  <div class="scroll-hint"><div class="scroll-track"></div>Scroll to explore</div>
+  <div class="scroll-hint" aria-hidden="true"><div class="scroll-track"></div>Scroll to explore</div>
 </section>
 
 <!-- ABOUT -->
-<section id="about">
+<section id="about" aria-labelledby="about-title">
   <div class="sec-label"><span>01</span> About</div>
-  <h2 class="sec-title">Crafting Code,<br><span class="hl">Building Experiences</span></h2>
+  <h2 class="sec-title" id="about-title">Crafting Code,<br><span class="hl">Building Experiences</span></h2>
   <div class="about-grid">
     <div class="about-text">
       <p>Hey, I'm <strong>Magesh Kumar E</strong> — a passionate <em>Full Stack Developer</em> based in Tamil Nadu, India. I specialize in building scalable web applications with modern technologies, bridging the gap between design and engineering.</p>
@@ -63,42 +89,42 @@
       </div>
     </div>
     <div class="about-stats">
-      <div class="stat-card"><div class="stat-num">10+</div><div class="stat-label">Certifications</div></div>
-      <div class="stat-card"><div class="stat-num">4+</div><div class="stat-label">Projects Built</div></div>
+      <div class="stat-card"><div class="stat-num">4</div><div class="stat-label">Projects Built</div></div>
+      <div class="stat-card"><div class="stat-num">2</div><div class="stat-label">Live Demos</div></div>
+      <div class="stat-card"><div class="stat-num">5+</div><div class="stat-label">Certifications</div></div>
       <div class="stat-card"><div class="stat-num">2027</div><div class="stat-label">Graduation Year</div></div>
-      <div class="stat-card"><div class="stat-num">∞</div><div class="stat-label">Curiosity</div></div>
     </div>
   </div>
 </section>
 
 <!-- SKILLS -->
-<section id="skills">
+<section id="skills" aria-labelledby="skills-title">
   <div class="sec-label"><span>02</span> Skills</div>
-  <h2 class="sec-title">My Tech<br><span class="hl">Arsenal</span></h2>
+  <h2 class="sec-title" id="skills-title">My Tech<br><span class="hl">Arsenal</span></h2>
   <div class="skills-grid">
     <div class="skill-group">
-      <span class="skill-icon">⚡</span>
+      <span class="skill-icon" aria-hidden="true">⚡</span>
       <div class="skill-group-name">Frontend</div>
       <div class="skill-tags">
         <span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span><span class="skill-tag">JavaScript</span><span class="skill-tag">React.js</span><span class="skill-tag">Tailwind CSS</span><span class="skill-tag">Bootstrap</span><span class="skill-tag">Vite</span><span class="skill-tag">TypeScript</span><span class="skill-tag">Recharts</span>
       </div>
     </div>
     <div class="skill-group">
-      <span class="skill-icon">🔧</span>
+      <span class="skill-icon" aria-hidden="true">🔧</span>
       <div class="skill-group-name">Backend</div>
       <div class="skill-tags">
         <span class="skill-tag">Python</span><span class="skill-tag">Java</span><span class="skill-tag">Node.js</span><span class="skill-tag">Express.js</span><span class="skill-tag">REST APIs</span><span class="skill-tag">Flask</span><span class="skill-tag">JWT</span><span class="skill-tag">bcrypt</span>
       </div>
     </div>
     <div class="skill-group">
-      <span class="skill-icon">🗄️</span>
+      <span class="skill-icon" aria-hidden="true">🗄️</span>
       <div class="skill-group-name">Database</div>
       <div class="skill-tags">
         <span class="skill-tag">MongoDB</span><span class="skill-tag">MySQL</span><span class="skill-tag">PostgreSQL</span><span class="skill-tag">Firebase</span><span class="skill-tag">Supabase</span>
       </div>
     </div>
     <div class="skill-group">
-      <span class="skill-icon">🛠️</span>
+      <span class="skill-icon" aria-hidden="true">🛠️</span>
       <div class="skill-group-name">Tools &amp; Others</div>
       <div class="skill-tags">
         <span class="skill-tag">Git</span><span class="skill-tag">GitHub</span><span class="skill-tag">VS Code</span><span class="skill-tag">Linux</span><span class="skill-tag">Networking</span><span class="skill-tag">DSA</span><span class="skill-tag">Vercel</span><span class="skill-tag">Render</span><span class="skill-tag">PWA</span>
@@ -108,131 +134,203 @@
 </section>
 
 <!-- PROJECTS -->
-<section id="projects">
+<section id="projects" aria-labelledby="projects-title">
   <div class="sec-label"><span>03</span> Projects</div>
-  <h2 class="sec-title">Things I've<br><span class="hl">Built</span></h2>
+  <h2 class="sec-title" id="projects-title">Things I've<br><span class="hl">Built</span></h2>
   <div class="projects-grid">
-    <div class="project-card">
-      <div class="project-hologram"><svg viewBox="0 0 60 60"><polygon points="30,5 55,20 55,40 30,55 5,40 5,20"/><polygon points="30,15 45,23 45,38 30,46 15,38 15,23"/></svg></div>
+
+    <article class="project-card">
+      <div class="project-visual" aria-hidden="true">
+        <svg viewBox="0 0 320 150" fill="none" stroke="#00fff7" stroke-width="1.5">
+          <rect x="18" y="14" width="284" height="122" rx="8"/><line x1="18" y1="36" x2="302" y2="36"/>
+          <circle cx="32" cy="25" r="3.5"/><circle cx="48" cy="25" r="3.5"/><circle cx="64" cy="25" r="3.5"/>
+          <rect x="18" y="36" width="64" height="100"/><line x1="30" y1="56" x2="70" y2="56"/><line x1="30" y1="72" x2="70" y2="72"/><line x1="30" y1="88" x2="70" y2="88"/><line x1="30" y1="104" x2="70" y2="104"/>
+          <rect x="105" y="96" width="26" height="28"/><rect x="145" y="78" width="26" height="46"/><rect x="185" y="86" width="26" height="38"/><rect x="225" y="60" width="26" height="64" stroke="#bf00ff"/>
+          <line x1="105" y1="52" x2="251" y2="52"/><line x1="105" y1="66" x2="230" y2="66"/>
+        </svg>
+      </div>
       <div class="project-num">Project 01</div>
-      <div class="project-title">GNC NPTEL Tracking &amp; Management System</div>
+      <h3 class="project-title">GNC NPTEL Tracking &amp; Management System</h3>
       <p class="project-desc">A college management platform for tracking NPTEL courses, monitoring student progress and managing certificates.</p>
+      <ul class="project-features">
+        <li>Centralised NPTEL course &amp; enrolment tracking</li>
+        <li>Student progress monitoring with certificate management</li>
+        <li>Full-stack React + Express + PostgreSQL architecture</li>
+      </ul>
       <div class="project-stack"><span class="stack-tag">React.js</span><span class="stack-tag">Vite</span><span class="stack-tag">Tailwind CSS</span><span class="stack-tag">Express.js</span><span class="stack-tag">PostgreSQL</span><span class="stack-tag">Supabase</span></div>
       <div class="project-links">
         <a class="project-link" href="https://github.com/EMagesh1408/Gnc-nptel-tracking-system" target="_blank" rel="noopener noreferrer" aria-label="GNC NPTEL Tracking &amp; Management System on GitHub">GitHub <span class="project-link-arrow">→</span></a>
         <a class="project-link" href="https://gnc-nptel-tracking-system.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="GNC NPTEL Tracking &amp; Management System live demo">Live Demo <span class="project-link-arrow">→</span></a>
       </div>
-    </div>
-    <div class="project-card">
-      <div class="project-hologram"><svg viewBox="0 0 60 60"><rect x="8" y="8" width="44" height="44" rx="4"/><circle cx="22" cy="24" r="6"/><path d="M10 44 Q22 32 34 38 Q44 32 50 38"/><line x1="34" y1="18" x2="50" y2="18"/><line x1="34" y1="26" x2="50" y2="26"/><line x1="34" y1="34" x2="46" y2="34"/></svg></div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-visual" aria-hidden="true">
+        <svg viewBox="0 0 320 150" fill="none" stroke="#bf00ff" stroke-width="1.5">
+          <rect x="18" y="14" width="284" height="122" rx="8"/><line x1="18" y1="36" x2="302" y2="36"/>
+          <circle cx="32" cy="25" r="3.5"/><circle cx="48" cy="25" r="3.5"/><circle cx="64" cy="25" r="3.5"/>
+          <circle cx="70" cy="72" r="10" stroke="#00fff7"/><path d="M52 104 Q70 88 88 104" stroke="#00fff7"/>
+          <circle cx="140" cy="72" r="10"/><path d="M122 104 Q140 88 158 104"/>
+          <circle cx="210" cy="72" r="10" stroke="#00fff7"/><path d="M192 104 Q210 88 228 104" stroke="#00fff7"/>
+          <line x1="40" y1="122" x2="280" y2="122"/><line x1="40" y1="132" x2="240" y2="132"/>
+          <line x1="262" y1="58" x2="282" y2="58"/><line x1="262" y1="72" x2="282" y2="72"/><line x1="262" y1="86" x2="282" y2="86"/>
+        </svg>
+      </div>
       <div class="project-num">Project 02</div>
-      <div class="project-title">Workforce 360 – Employee Management System</div>
+      <h3 class="project-title">Workforce 360 – Employee Management System</h3>
       <p class="project-desc">An employee management platform designed to manage employee information and simplify administrative operations.</p>
+      <ul class="project-features">
+        <li>Centralised employee information management</li>
+        <li>Streamlined administrative workflows</li>
+        <li>TypeScript React frontend with Express + MongoDB API</li>
+      </ul>
       <div class="project-stack"><span class="stack-tag">React.js</span><span class="stack-tag">TypeScript</span><span class="stack-tag">Vite</span><span class="stack-tag">Tailwind CSS</span><span class="stack-tag">Express.js</span><span class="stack-tag">MongoDB</span></div>
       <div class="project-links">
         <a class="project-link" href="https://github.com/EMagesh1408/Workforce360" target="_blank" rel="noopener noreferrer" aria-label="Workforce 360 on GitHub">GitHub <span class="project-link-arrow">→</span></a>
         <a class="project-link" href="https://workforce360-beta.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Workforce 360 live demo">Live Demo <span class="project-link-arrow">→</span></a>
       </div>
-    </div>
-    <div class="project-card">
-      <div class="project-hologram"><svg viewBox="0 0 60 60"><line x1="8" y1="30" x2="52" y2="30"/><line x1="16" y1="18" x2="16" y2="42"/><line x1="44" y1="18" x2="44" y2="42"/><line x1="24" y1="23" x2="24" y2="37"/><line x1="36" y1="23" x2="36" y2="37"/></svg></div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-visual" aria-hidden="true">
+        <svg viewBox="0 0 320 150" fill="none" stroke="#00fff7" stroke-width="1.5">
+          <rect x="60" y="18" width="200" height="114" rx="8"/><line x1="60" y1="44" x2="260" y2="44"/><line x1="92" y1="10" x2="92" y2="26"/><line x1="228" y1="10" x2="228" y2="26"/>
+          <line x1="82" y1="66" x2="238" y2="66"/><line x1="82" y1="88" x2="238" y2="88"/><line x1="82" y1="110" x2="238" y2="110"/>
+          <line x1="114" y1="44" x2="114" y2="132"/><line x1="146" y1="44" x2="146" y2="132"/><line x1="178" y1="44" x2="178" y2="132"/><line x1="210" y1="44" x2="210" y2="132"/>
+          <circle cx="130" cy="77" r="4" fill="#bf00ff" stroke="none"/><circle cx="194" cy="99" r="4" fill="#bf00ff" stroke="none"/><circle cx="162" cy="121" r="4" fill="#00fff7" stroke="none"/>
+        </svg>
+      </div>
       <div class="project-num">Project 03</div>
-      <div class="project-title">Gym Management System</div>
+      <h3 class="project-title">Gym Management System</h3>
       <p class="project-desc">A gym management application for managing gym members, tracking attendance, recording workouts and monitoring weekly workout completion.</p>
+      <ul class="project-features">
+        <li>Member onboarding &amp; attendance tracking</li>
+        <li>Workout logging with weekly completion insights</li>
+        <li>JWT-secured Node.js / Express API</li>
+      </ul>
       <div class="project-stack"><span class="stack-tag">React.js</span><span class="stack-tag">Vite</span><span class="stack-tag">Node.js</span><span class="stack-tag">Express.js</span><span class="stack-tag">MongoDB</span><span class="stack-tag">JWT Auth</span></div>
       <div class="project-links">
         <a class="project-link" href="https://github.com/EMagesh1408/BodyLife-Fitness-Center" target="_blank" rel="noopener noreferrer" aria-label="Gym Management System on GitHub">GitHub <span class="project-link-arrow">→</span></a>
       </div>
-    </div>
-    <div class="project-card">
-      <div class="project-hologram"><svg viewBox="0 0 60 60"><rect x="18" y="5" width="24" height="50" rx="5"/><line x1="26" y1="10" x2="34" y2="10"/><circle cx="30" cy="48" r="2"/><rect x="23" y="16" width="14" height="24" rx="1"/></svg></div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-visual" aria-hidden="true">
+        <svg viewBox="0 0 320 150" fill="none" stroke="#00fff7" stroke-width="1.5">
+          <rect x="128" y="10" width="64" height="130" rx="12"/><line x1="148" y1="22" x2="172" y2="22"/><circle cx="160" cy="128" r="3.5"/>
+          <rect x="140" y="36" width="40" height="52" rx="4"/>
+          <circle cx="152" cy="104" r="5" stroke="#bf00ff"/><circle cx="168" cy="104" r="5"/><circle cx="184" cy="104" r="5" stroke="#bf00ff"/>
+          <line x1="52" y1="52" x2="104" y2="52"/><circle cx="84" cy="52" r="5" fill="#bf00ff" stroke="none"/>
+          <line x1="52" y1="80" x2="104" y2="80"/><circle cx="68" cy="80" r="5" fill="#00fff7" stroke="none"/>
+          <line x1="52" y1="108" x2="104" y2="108"/><circle cx="94" cy="108" r="5" fill="#00fff7" stroke="none"/>
+          <line x1="216" y1="52" x2="268" y2="52"/><circle cx="240" cy="52" r="5" fill="#00fff7" stroke="none"/>
+          <line x1="216" y1="80" x2="268" y2="80"/><circle cx="256" cy="80" r="5" fill="#bf00ff" stroke="none"/>
+          <line x1="216" y1="108" x2="268" y2="108"/><circle cx="228" cy="108" r="5" fill="#bf00ff" stroke="none"/>
+        </svg>
+      </div>
       <div class="project-num">Project 04</div>
-      <div class="project-title">MK Labs – Custom Smartphone Platform</div>
+      <h3 class="project-title">MK Labs – Custom Smartphone Platform</h3>
       <p class="project-desc">A smartphone product platform featuring product presentation and a modern customization interface.</p>
+      <ul class="project-features">
+        <li>Immersive smartphone product presentation</li>
+        <li>Interactive customisation interface</li>
+        <li>UI/UX-focused, hand-crafted vanilla build</li>
+      </ul>
       <div class="project-stack"><span class="stack-tag">HTML5</span><span class="stack-tag">CSS3</span><span class="stack-tag">JavaScript</span><span class="stack-tag">Product Design</span><span class="stack-tag">UI/UX Design</span></div>
       <div class="project-links">
         <a class="project-link" href="https://github.com/EMagesh1408/MK-Labs" target="_blank" rel="noopener noreferrer" aria-label="MK Labs on GitHub">GitHub <span class="project-link-arrow">→</span></a>
       </div>
-    </div>
+    </article>
+
   </div>
 </section>
 
 <!-- EDUCATION -->
-<section id="education">
+<section id="education" aria-labelledby="education-title">
   <div class="sec-label"><span>04</span> Education</div>
-  <h2 class="sec-title">Learning<br><span class="hl">Journey</span></h2>
+  <h2 class="sec-title" id="education-title">Learning<br><span class="hl">Journey</span></h2>
   <div class="edu-timeline">
     <div class="edu-item">
       <div class="edu-year">2024 – 2027 · 3rd Year</div>
-      <div class="edu-title">Bachelor's Degree</div>
+      <h3 class="edu-title">Bachelor's Degree — In Progress</h3>
       <div class="edu-sub">Guru Nanak College (Autonomous), Velachery, Chennai<br>Coursework: Python · Java · Data Structures · Software Engineering</div>
       <div class="edu-progress-wrap">
-        <div class="edu-progress-bar"><div class="edu-progress-fill"></div></div>
+        <div class="edu-progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Degree progress"><div class="edu-progress-fill"></div></div>
         <span class="edu-progress-label">75% complete · Graduating 2027</span>
       </div>
     </div>
     <div class="edu-item">
       <div class="edu-year">Ongoing</div>
-      <div class="edu-title">Self-Directed Technical Learning</div>
+      <h3 class="edu-title">Self-Directed Technical Learning</h3>
       <div class="edu-sub">Full Stack Development · Cloud &amp; Networking · Database Administration</div>
     </div>
   </div>
   <div class="certs-grid">
-    <div class="cert-card"><span class="cert-icon">🌐</span><div><div class="cert-name">Networking Fundamentals</div><div class="cert-org">Cisco Networking Academy</div></div></div>
-    <div class="cert-card"><span class="cert-icon">🍃</span><div><div class="cert-name">MongoDB Developer</div><div class="cert-org">MongoDB University</div></div></div>
-    <div class="cert-card"><span class="cert-icon">📊</span><div><div class="cert-name">Data Science Track</div><div class="cert-org">Scaler Topics</div></div></div>
-    <div class="cert-card"><span class="cert-icon">🐍</span><div><div class="cert-name">Python Programming</div><div class="cert-org">DataFlair</div></div></div>
-    <div class="cert-card"><span class="cert-icon">🏭</span><div><div class="cert-name">Technical Certification</div><div class="cert-org">MSME–CFTI Chennai</div></div></div>
+    <div class="cert-card"><span class="cert-icon" aria-hidden="true">🌐</span><div><div class="cert-name">Networking Fundamentals</div><div class="cert-org">Cisco Networking Academy</div></div></div>
+    <div class="cert-card"><span class="cert-icon" aria-hidden="true">🍃</span><div><div class="cert-name">MongoDB Developer</div><div class="cert-org">MongoDB University</div></div></div>
+    <div class="cert-card"><span class="cert-icon" aria-hidden="true">📊</span><div><div class="cert-name">Data Science Track</div><div class="cert-org">Scaler Topics</div></div></div>
+    <div class="cert-card"><span class="cert-icon" aria-hidden="true">🐍</span><div><div class="cert-name">Python Programming</div><div class="cert-org">DataFlair</div></div></div>
+    <div class="cert-card"><span class="cert-icon" aria-hidden="true">🏭</span><div><div class="cert-name">Technical Certification</div><div class="cert-org">MSME–CFTI Chennai</div></div></div>
   </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact">
-  <div class="sec-label" style="justify-content:center"><span>05</span> Contact</div>
-  <h2 class="sec-title" style="text-align:center">Let's Build<br><span class="hl">Something Great</span></h2>
+<section id="contact" aria-labelledby="contact-title">
+  <div class="sec-label centered"><span>05</span> Contact</div>
+  <h2 class="sec-title centered-title" id="contact-title">Let's Build<br><span class="hl">Something Great</span></h2>
   <div class="contact-inner">
     <p class="contact-intro">Whether you have a project in mind, a collaboration, or just want to say hello — I'd love to hear from you.</p>
-    <div class="contact-form">
+    <div class="contact-socials">
+      <a class="social-pill" href="https://github.com/EMagesh1408" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <a class="social-pill" href="https://www.instagram.com/actor_magesh1408" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+      <a class="social-pill" href="mailto:mageshelango1408@gmail.com">Email <span aria-hidden="true">↗</span></a>
+    </div>
+    <form class="contact-form" id="mailForm" action="mailto:mageshelango1408@gmail.com" method="post" enctype="text/plain">
       <div class="contact-form-title">Get in Touch</div>
       <div class="form-row">
         <div class="form-group">
           <label class="form-label" for="visitorName">Your Name</label>
-          <input class="form-input" type="text" id="visitorName" placeholder="Enter your name" autocomplete="off">
+          <input class="form-input" type="text" id="visitorName" name="name" placeholder="Enter your name" autocomplete="name" required>
         </div>
         <div class="form-group">
           <label class="form-label" for="visitorEmail">Your Email</label>
-          <input class="form-input" type="email" id="visitorEmail" placeholder="you@example.com" autocomplete="off">
+          <input class="form-input" type="email" id="visitorEmail" name="email" placeholder="you@example.com" autocomplete="email" required>
         </div>
       </div>
       <div class="form-group">
         <label class="form-label" for="visitorMsg">Message</label>
-        <textarea class="form-input" id="visitorMsg" placeholder="Tell me about your project or idea..."></textarea>
+        <textarea class="form-input" id="visitorMsg" name="message" placeholder="Tell me about your project or idea..."></textarea>
       </div>
-      <button class="form-submit" onclick="sendMail()">⬡ &nbsp;Transmit Message</button>
-      <div class="toast" id="toast">✓ Opening your email app now...</div>
-    </div>
+      <p class="form-error" id="formError" role="alert" hidden></p>
+      <button class="form-submit" type="submit">⬡ &nbsp;Transmit Message</button>
+      <div class="toast" id="toast" role="status" aria-live="polite">✓ Opening your email app now…</div>
+    </form>
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="ft-left">
-    <span class="ft-brand">© 2026 Magesh Kumar E</span>
+    <span class="ft-brand">© <span id="year">2026</span> Magesh Kumar E</span>
     <span class="ft-sep" aria-hidden="true"></span>
     <span class="ft-rights">All rights reserved by Magesh</span>
   </div>
   <div class="ft-right">
     <span class="ft-cta">Stay in the Loop?</span>
     <a href="https://github.com/EMagesh1408" target="_blank" rel="noopener noreferrer" class="contact-icon" aria-label="GitHub" title="GitHub">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-      </a>
-      <a href="https://www.instagram.com/actor_magesh1408" target="_blank" rel="noopener noreferrer" class="contact-icon insta" aria-label="Instagram" title="Instagram">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-      </a>
-      <a href="mailto:mageshelango1408@gmail.com" class="contact-icon mail" aria-label="Email" title="Email">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-      </a>
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/actor_magesh1408" target="_blank" rel="noopener noreferrer" class="contact-icon insta" aria-label="Instagram" title="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+    </a>
+    <a href="mailto:mageshelango1408@gmail.com" class="contact-icon mail" aria-label="Email" title="Email">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    </a>
   </div>
 </footer>
+
+<button id="toTop" aria-label="Back to top">↑</button>
 
 <script src="script.js"></script>
 </body>
