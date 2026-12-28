@@ -200,6 +200,7 @@ textarea.form-input{resize:vertical;min-height:110px;margin-bottom:18px}
 .contact-icon{width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;color:var(--text);border:1px solid rgba(255,255,255,0.1);border-radius:50%;cursor:none;transition:all 0.3s}
 .contact-icon svg{width:18px;height:18px}
 .contact-icon:hover{color:var(--c1);border-color:rgba(0,255,247,0.45);box-shadow:0 0 18px rgba(0,255,247,0.25);transform:translateY(-3px)}
+.contact-icon.linkedin:hover{color:#4da3ff;border-color:rgba(77,163,255,0.5);box-shadow:0 0 18px rgba(77,163,255,0.25)}
 .contact-icon.insta:hover{color:#e1306c;border-color:rgba(225,48,108,0.5);box-shadow:0 0 18px rgba(225,48,108,0.25)}
 .contact-icon.mail:hover{color:var(--c2);border-color:rgba(191,0,255,0.5);box-shadow:0 0 18px rgba(191,0,255,0.25)}
 
